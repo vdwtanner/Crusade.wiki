@@ -1,1 +1,12 @@
 Welcome to the Crusade wiki!
+
+# Controls
+## Menu
+ - up and down arrow keys to navigate the menu
+ - 'Z', Enter or Space to choose the selected option
+ - Escape to go back (quits the game if at the title menu)
+
+## Game
+ - Z, X, C, V are your ability keys
+ - arrow keys to move. Up arrow will make you jump
+ - Escape to bring up the in-game menu
