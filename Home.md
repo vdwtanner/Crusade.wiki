@@ -14,6 +14,6 @@ Welcome to the Crusade wiki!
  - Escape to bring up the in-game menu
 
 Original Contributors:
-Tanner Van De Walle
-Zac Corley
-Dalton Barrett
+- Tanner Van De Walle
+- Zac Corley
+- Dalton Barrett
