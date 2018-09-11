@@ -12,3 +12,8 @@ Welcome to the Crusade wiki!
  - Z, X, C, V are your ability keys
  - arrow keys to move. Up arrow will make you jump
  - Escape to bring up the in-game menu
+
+Original Contributors:
+Tanner Van De Walle
+Zac Corley
+Dalton Barrett
