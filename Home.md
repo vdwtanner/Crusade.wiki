@@ -1,5 +1,7 @@
 Welcome to the Crusade wiki!
 
+[Demo video](https://www.youtube.com/watch?v=v7t99excI2Y)
+
 # Controls
 ## Menu
  - up and down arrow keys to navigate the menu
