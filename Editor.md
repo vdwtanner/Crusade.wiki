@@ -29,6 +29,8 @@ Each layer contains a grid of blocks, some of which the player can interact with
     Layer 0: foliage (such as grass and leaves)
 This setup gives you a good amount of artistic freedom. Experiment with objects on multiple layers to provide a sense of depth to your levels.
 
+_There are multiple ways to view your tile layers. Go to `View > Layers` to experiment and find the view that best suits your needs_
+
 ## Open an existing file
 To open an existing file, go to File > Open in the toolbar. In the window that opens, browse to `img/Worlds` and select the world file you would like to open.
 
