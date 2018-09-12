@@ -33,13 +33,33 @@ This setup gives you a good amount of artistic freedom. Experiment with objects 
 To open an existing file, go to File > Open in the toolbar. In the window that opens, browse to `img/Worlds` and select the world file you would like to open.
 
 # Controls
+The buttons on the far left of the screen don't actually do anything. We had intentions to implement them, but there's only so much that can be done in a single semester.
+
 ## Movement
 - WASD to move the camera
 - Q to zoom in
 - E to zoom out
 
 ## Tile placement
-- V pencil tool (will automatically switch to Tile placement)
+- Scroll wheel - change the current layer
+- V - pencil tool (will automatically switch to Tile placement mode)
     - Click to place a tile
-- B box tool (will automatically switch to Tile placement)
+- B - box tool (will automatically switch to Tile placement mode)
     - Click once to choose box start, click a second time to select box extent
+- Click a tile type in the list to the left to choose the tile to place
+    - The `ERASER` listing will delete any tiles that you click on
+
+## Enemy placement
+- N - Enemy tool (Will automatically switch to Enemy placement mode)
+    - Click to place an enemy. The currently selected layer doesn't matter as they will only exist on the active layer
+- Click an enemy name in the list to the left to choose an enemy to place
+    - The `ERASER` listing will delete any enemies that you click on
+
+## Player Spawn placement
+- M - Switches to the player spawn placement mode
+    - clicking multiple times will just update the player spawn location
+    - **If a spawn location isn't placed, the player will start at the bottom left corner of the map**
+
+## Trigger placement
+- T - Switches to the trigger placement mode. _All triggers are placed using a box tool, but you can do a single tile trigger by clicking the same tile twice_
+    - Select a trigger from the list to the left to start placing that type of trigger
