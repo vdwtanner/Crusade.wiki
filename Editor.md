@@ -65,3 +65,4 @@ The buttons on the far left of the screen don't actually do anything. We had int
 ## Trigger placement
 - T - Switches to the trigger placement mode. _All triggers are placed using a box tool, but you can do a single tile trigger by clicking the same tile twice_
     - Select a trigger from the list to the left to start placing that type of trigger
+    - **If you add a new script to `img/Scripts`, simply switch to a different tool and then back to the trigger tool and the editor will show your new script**
