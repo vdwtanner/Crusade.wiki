@@ -14,10 +14,10 @@ at the beginning of the lua file
 
 ## Entry Points
 
-function onEnterTrigger(context, trigger, collider)
+function onEnterTrigger(context, trigger, collider) 
 - Called when the player enters a trigger
 
-function onExitTrigger(context, trigger, collider)
+function onExitTrigger(context, trigger, collider) 
 - Called when the player exits a trigger
 
 List of crusade api functions that can be called in lua trigger files:
