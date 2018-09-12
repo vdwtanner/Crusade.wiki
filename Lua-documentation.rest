@@ -1,4 +1,5 @@
-[Example Scripts](https://github.com/vdwtanner/Crusade/tree/master/Final%20Src/img/Scripts)
+`Example Scripts
+<https://github.com/vdwtanner/Crusade/tree/master/Final%20Src/img/Scripts>`_.
 
 Flags:
 Each lua trigger may have a list of flags defined at the beginning of the file to determine it's behavior
