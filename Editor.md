@@ -31,3 +31,15 @@ This setup gives you a good amount of artistic freedom. Experiment with objects 
 
 ## Open an existing file
 To open an existing file, go to File > Open in the toolbar. In the window that opens, browse to `img/Worlds` and select the world file you would like to open.
+
+# Controls
+## Movement
+- WASD to move the camera
+- Q to zoom in
+- E to zoom out
+
+## Tile placement
+- V pencil tool (will automatically switch to Tile placement)
+    - Click to place a tile
+- B box tool (will automatically switch to Tile placement)
+    - Click once to choose box start, click a second time to select box extent
