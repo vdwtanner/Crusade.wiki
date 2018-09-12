@@ -1,6 +1,6 @@
 Welcome to the Crusade wiki!
 
-[Demo video](https://www.youtube.com/watch?v=v7t99excI2Y)
+[Demo video](https://www.youtube.com/watch?v=v7t99excI2Y) (Appologies in advance for the audio quality, specifically that of the fireball explosion. My recording software distorted it for some reason)
 
 # Controls
 ## Menu
