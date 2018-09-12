@@ -2,7 +2,7 @@ The editor can be accessed either by running CrusadeLevelEditor.exe or selecting
 
 _Unless otherwise stated, all directories listed are in your Crusade folder._
 
-## Start up
+# Start up
 In order to use the editor, you will first need to tell it where a couple of XML files are. _Unfortunately this must be done each time the editor is opened, so don't close it until you are sure you are done editing_.
 1. Go to Map > Tiles > "Load Tileset" and in the window that opens browse to the `img` directory, and select `Tiles.xml`. If successful, you should now see a list of tile names in the left side panel.
 2. Go to Map > Enemies > "Load Enemy list" and in the window that opens browse to the `img` directory, and select `Enemy.xml`. If successful, you should now see a list of enemy names in the left side panel.
