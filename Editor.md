@@ -31,6 +31,11 @@ This setup gives you a good amount of artistic freedom. Experiment with objects 
 
 _There are multiple ways to view your tile layers. Go to `View > Layers` to experiment and find the view that best suits your needs_
 
+### Setting the mood
+It is possible to set the background image and audio in the editor as well!
+- `Map > Set Background` to set the background image
+- `Map > Set Music` to set the background music
+
 ## Open an existing file
 To open an existing file, go to File > Open in the toolbar. In the window that opens, browse to `img/Worlds` and select the world file you would like to open.
 
@@ -47,7 +52,8 @@ The buttons on the far left of the screen don't actually do anything. We had int
 - V - pencil tool (will automatically switch to Tile placement mode)
     - Click to place a tile
 - B - box tool (will automatically switch to Tile placement mode)
-    - Click once to choose box start, click a second time to select box extent
+    - Left Click once to choose box start, Left click a second time to select box extent
+    - Right click to cancel
 - Click a tile type in the list to the left to choose the tile to place
     - The `ERASER` listing will delete any tiles that you click on
 
